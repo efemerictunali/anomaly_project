@@ -1,5 +1,4 @@
-BGT 205 Siber Güvenlik 1 - Ara Sınav Projesi
-Konu 3: Ağ Trafiği Anomali Tespiti ve Uzaklık Vektörleri Analizi
+
 
 Python sürümü: Python 3.14
 
